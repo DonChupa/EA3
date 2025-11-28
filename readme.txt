@@ -1,4 +1,5 @@
 Técnica Seleccionada: Análisis de Componentes Principales (PCA)
+DECIDÍ DE MOVER LOS ARCHIVOS A OTRO REPOSITORIO PARA MANTENER UN MAYOR ORDEN EN MI TRABAJO, ESPERO NO LE MOLESTE
 Justificación de la Elección: El preprocesamiento (One-Hot Encoding) aumentó la dimensionalidad a 251 features, lo que incrementa el riesgo de overfitting y lentifica el entrenamiento. PCA es la herramienta estándar para reducir features mientras se conserva la mayor parte de la varianza
 
 PARA EJECUTAR SCRIPT: 
